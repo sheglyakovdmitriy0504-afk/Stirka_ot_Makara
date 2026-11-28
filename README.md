@@ -1,0 +1,1 @@
+# Stirka_ot_Makara
